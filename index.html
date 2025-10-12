@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devin Hien - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 1rem 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 0.5rem;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+    }
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 2rem auto;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      border-bottom: 2px solid #333;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .project {
+      background: #fff;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .project img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 0.5rem;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #333;
+      color: #fff;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Devin Hien</h1>
+    <p>Computer Science Student | UCSB</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Devin, a Computer Science student at UCSB. I’ve loved working with computers 
+        ever since I was a kid, and I’m especially passionate about problem-solving. 
+        I have hands-on experience building interactive applications in Python and C++, 
+        including GUI-based projects and command-line tools. Through coursework and personal projects, 
+        I have developed strong problem-solving skills, proficiency with certain data structures and 
+        algorithms, and experience designing efficient solutions. My portfolio showcases projects that 
+        reflect my growth as a developer and my passion for creating functional and user-friendly software.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Rock-Paper-Scissors (Python, PyQt5)</h3>
+        <p>
+          A desktop game built with Python and PyQt5 where players compete against the computer 
+          in Rock-Paper-Scissors. The project features a graphical interface with a menu, gameplay, 
+          and result screens. This was my first GUI project, where I learned to transition from 
+          simple command-line programs to creating interactive applications with multiple windows.
+          Game features a simple player action and random action from the computer. Users can play
+          in gamemodes of best of 1, 3, or 5.
+        </p>
+        <img src="images/rps-demo.gif" alt="Gameplay of Rock-Paper-Scissors GUI application">
+      </div>
+
+      <div class="project">
+        <h3>Scientific Calculator (Python, PyQt5)</h3>
+        <p>
+          A scientific calculator application with a polished graphical interface built using 
+          Python and PyQt5. Supports basic arithmetic as well as advanced functions such as sine, 
+          cosine, tangent, logarithms, square root, and parentheses handling. I designed a custom 
+          expression evaluation engine, which deepened my understanding of parsing and computation 
+          beyond Python’s built-in tools.
+        </p>
+        <img src="images/calc-demo.gif" alt="Scientific Calculator in action">
+      </div>
+
+      <div class="project">
+        <h3>Movie Searcher (C++, STL)</h3>
+        <p>
+          A C++ application that allows users to search for movies by title prefixes and retrieve 
+          results. Built with standard template library (STL) data structures, the project 
+          emphasizes efficient searching and memory usage. Through this project, I gained 
+          experience with time/space complexity trade-offs, understanding working with files, 
+          and implemented features similar to real-world search engines.
+        </p>
+        <img src="images/movie-searcher-demo.gif" alt="Movie Searcher Screenshot">
+      </div>
+
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:devin.hien.dev@gmail.com">devin.hien.dev@gmail.com</a><br>
+        GitHub: <a href="https://github.com/devinhien" target="_blank">https://github.com/devinhien</a>
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Devin Hien. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
